@@ -1,0 +1,3 @@
+nombre,apellido,cedula,hospital,lugarHospital,estadoMunicipio,direccion,situacion,notas
+Carlos,Ramirez,V12345678,Hospital Central,Valencia,Carabobo,Av Bolivar,ingresado,Ejemplo reemplazable
+Maria,Torres,V87654321,Hospital Universitario,Caracas,Distrito Capital,Zona universitaria,por confirmar,Ejemplo reemplazable
